@@ -1,4 +1,4 @@
-This is (mine 😊) build task for SjASMPlus macro-assembler which you can modify by your own and put into your project's directory in `.vscode/tasks.json`.
+This is example build task for SjASMPlus macro-assembler which you can modify by your own and put into your project's directory in `.vscode/tasks.json`.
 
 ```json
 {
