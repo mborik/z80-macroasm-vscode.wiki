@@ -1,6 +1,4 @@
-This is (my 😊) build task for SjASMPlus macro-assembler which you can modify by your own and put into your project's directory in `.vscode/tasks.json`.
-
-Most important section for you will be `"args"` where you should put your entry assembly file and output listing file.
+This is (mine 😊) build task for SjASMPlus macro-assembler which you can modify by your own and put into your project's directory in `.vscode/tasks.json`.
 
 ```json
 {
@@ -11,13 +9,19 @@ Most important section for you will be `"args"` where you should put your entry 
             "type": "shell",
             "command": "sjasmplus",
             "options": {
-                "cwd": "${workspaceFolder}"
+                "cwd": "${fileDirname}"
             },
             "args": [
                 "--nologo",
-                "--lst=output.lst",
-                "%ENTRYFILE%.asm"
+                "--lst=${fileBasenameNoExtension}.lst",
+                "${fileBasename}"
             ],
+            "linux": {
+                "command": "/usr/local/bin/sjasmplus",
+            },
+            "osx": {
+                "command": "/path/to/sjasmplus",
+            },
             "windows": {
                 "command": "sjasmplus.exe",
                 "options": {
