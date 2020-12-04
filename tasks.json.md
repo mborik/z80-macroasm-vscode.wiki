@@ -23,7 +23,7 @@ This is example build task for SjASMPlus macro-assembler which you can modify by
                 "command": "/path/to/sjasmplus",
             },
             "windows": {
-                "command": "sjasmplus.exe",
+                "command": "X:\\path\\to\\sjasmplus.exe",
                 "options": {
                     "shell": {
                         "executable": "C:\\WINDOWS\\System32\\cmd.exe",
