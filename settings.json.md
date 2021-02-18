@@ -1,18 +1,22 @@
 This is my suggested project's settings which you can modify by your own preferences and put into your project's directory in `.vscode/settings.json`.
 
-Directive `"files.associations"` overrides associations for assembly language sources to this extension _(prevent from mismatches)_ and there are two another important directives, `"editor.colorDecorators"` which disables color swatches and "pigments" on minimap for hexadecimal values starting with `#` which are common in assembler. 
-
-```json
+```js
 {
     "[z80-macroasm]": {
+        // optional settings to change native behaviour of VSCode
         "editor.tabSize": 8,
         "editor.insertSpaces": false,
-        "editor.colorDecorators": false,
         "editor.rulers": [80],
         "files.eol": "\n",
+
+        // disables color swatches or "pigments" on minimap because
+        // hex-values starting with `#` are common number format in asm
+        "editor.colorDecorators": false,
+        // disable intrusive formatting while typing a code
+        "editor.formatOnType": false,
     },
 
-    "z80-macroasm.files.include": "**/*.{a80,asm,inc,a}",
+    "z80-macroasm.files.include": "**/*.{a80,asm,inc}",
     "z80-macroasm.seekSymbolsThroughWorkspace": false,
     "z80-macroasm.format.baseIndent": 2,
     "z80-macroasm.format.controlIndent": 1,
@@ -23,6 +27,8 @@ Directive `"files.associations"` overrides associations for assembly language so
     "z80-macroasm.format.colonAfterLabels": "no-change",
     "z80-macroasm.format.splitInstructionsByColon": true,
 
+    // overrides associations for another assembly language
+    // parsers and extensions to prevent from mismatches
     "files.associations": {
         "*.{a80,asm,inc}": "z80-macroasm"
     },
