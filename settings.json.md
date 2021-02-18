@@ -1,4 +1,4 @@
-This is my suggested project's settings which you can modify by your own preferences and put into your project's directory in `.vscode/settings.json`.
+This is my suggested project's settings which you can modify by your own preferences and put into your project's directory in `.vscode/settings.json` or change global settings of VSCode.
 
 ```js
 {
