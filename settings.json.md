@@ -12,7 +12,7 @@ This is my suggested project's settings which you can modify by your own prefere
         // disables color swatches or "pigments" on minimap because
         // hex-values starting with `#` are common number format in asm
         "editor.colorDecorators": false,
-        // (optional) disable intrusive formatting while typing a code
+        // disable intrusive formatting while typing a code
         "editor.formatOnType": false,
     },
 
