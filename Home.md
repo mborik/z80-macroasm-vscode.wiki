@@ -80,23 +80,23 @@ These values can be used in `.vscode/tasks.json` of your project's build task.
   - in Outline side-bar
 
 ### Definitions:
-> ![Definitions](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-definition.png)
+> ![Definitions](https://github.com//mborik/z80-macroasm-vscode/raw/main/images/z80-macroasm-definition.png)
 
 - Generated map of every symbol defined considers also modules or temporal labels:
-> ![Peek Definition demo](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-definition-peek.gif)
+> ![Peek Definition demo](https://github.com//mborik/z80-macroasm-vscode/raw/main/images/z80-macroasm-definition-peek.gif)
 
 - Show symbol's value or specific definiton on hover:
-> ![Hover over symbol demo](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-hover.gif)
+> ![Hover over symbol demo](https://github.com//mborik/z80-macroasm-vscode/raw/main/images/z80-macroasm-hover.gif)
 
 ### Completion:
-> ![Completion](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-completion.png)
+> ![Completion](https://github.com//mborik/z80-macroasm-vscode/raw/main/images/z80-macroasm-completion.png)
 
 - Inteligent completion of directives, pseudo-instructions, Z80 instructions, registers, labels or symbols:
-> ![Completion demo](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-completion-demo.gif)
+> ![Completion demo](https://github.com//mborik/z80-macroasm-vscode/raw/main/images/z80-macroasm-completion-demo.gif)
 
 ### Renaming:
 - Allow to rename labels, local labels, module names or macro indetifiers in InteliSense meaning.
-> ![Renaming demo](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-rename.gif)
+> ![Renaming demo](https://github.com//mborik/z80-macroasm-vscode/raw/main/images/z80-macroasm-rename.gif)
 
 
 ## ⌨️ Credits
@@ -108,4 +108,4 @@ This extension was done by **Martin Bórik** with some inspirations from these V
 
 ## 📋 License
 
-Extension is licensed under the [MIT license](https://github.com/mborik/z80-macroasm-vscode/blob/master/LICENSE).
+Extension is licensed under the [MIT license](https://github.com/mborik/z80-macroasm-vscode/blob/main/LICENSE).
