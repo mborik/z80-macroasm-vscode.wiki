@@ -41,6 +41,15 @@ These few options allows you to configure extension's behavior but primarily you
   > default: `"round"`
 - `z80-macroasm.format.colonAfterLabels` - Put colon after each label or symbol (true or false, `"no-change"` keeps it untouched).
   > default: `"no-change"`
+- `z80-macroasm.format.hexaNumberStyle` - Define which hexadecimal number format you prefer to reformat:
+  >+ **"no-change"** - no reformat happen (default)
+  >+ **"hash"**: `#1fff` | `#B45D`
+  >+ **"motorola"**: `$1fff` | `$B45D`
+  >+ **"intel"**: `1fffh` | `0B45Dh`
+  >+ **"intel-uppercase"**: `1fffH` | `0B45DH`
+  >+ **"c-style"**: `0x1fff` | `0xB45D`
+- `z80-macroasm.format.hexaNumberCase` - When reformatting of hexadecimal numbers was enabled, whether it's to be additional case processing applied when `true` means uppercased, `false` lowercased.
+  > default: `"no-change"`
 - `z80-macroasm.format.splitInstructionsByColon` - Split colon separated instructions to lines.
   > default: `true`
 
@@ -71,23 +80,23 @@ These values can be used in `.vscode/tasks.json` of your project's build task.
   - in Outline side-bar
 
 ### Definitions:
-> ![Definitions](/mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-definition.png)
+> ![Definitions](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-definition.png)
 
 - Generated map of every symbol defined considers also modules or temporal labels:
-> ![Peek Definition demo](/mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-definition-peek.gif)
+> ![Peek Definition demo](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-definition-peek.gif)
 
 - Show symbol's value or specific definiton on hover:
-> ![Hover over symbol demo](/mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-hover.gif)
+> ![Hover over symbol demo](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-hover.gif)
 
 ### Completion:
-> ![Completion](/mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-completion.png)
+> ![Completion](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-completion.png)
 
 - Inteligent completion of directives, pseudo-instructions, Z80 instructions, registers, labels or symbols:
-> ![Completion demo](/mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-completion-demo.gif)
+> ![Completion demo](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-completion-demo.gif)
 
 ### Renaming:
 - Allow to rename labels, local labels, module names or macro indetifiers in InteliSense meaning.
-> ![Renaming demo](/mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-rename.gif)
+> ![Renaming demo](https://github.com//mborik/z80-macroasm-vscode/raw/master/images/z80-macroasm-rename.gif)
 
 
 ## ⌨️ Credits
