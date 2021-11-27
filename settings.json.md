@@ -2,8 +2,8 @@ This is my suggested project's settings which you can modify by your own prefere
 
 ```js
 {
+    // language-specific settings to change native behaviour of VSCode
     "[z80-macroasm]": {
-        // optional settings to change native behaviour of VSCode
         "editor.tabSize": 8,
         "editor.insertSpaces": false,
         "editor.rulers": [80],
@@ -12,8 +12,8 @@ This is my suggested project's settings which you can modify by your own prefere
         // disables color swatches or "pigments" on minimap because
         // hex-values starting with `#` are common number format in asm
         "editor.colorDecorators": false,
-        // language specific formatting while typing a code
-        "editor.formatOnType": true, // or false if you find it intrusive :)
+        // formatting while typing a code (disable if you find it intrusive)
+        "editor.formatOnType": true,
     },
 
     "z80-macroasm.files.include": "**/*.{a80,asm,inc}",
