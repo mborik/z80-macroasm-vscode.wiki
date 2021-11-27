@@ -1,11 +1,48 @@
-This is example build task for SjASMPlus macro-assembler which you can modify by your own and put into your project's directory in `.vscode/tasks.json`.
+There are two examples of build tasks (in this case specific for SjASMPlus macro-assembler) but you can modify them by your own and put into your project or workspace directory in `.vscode/tasks.json`.
 
 ```json
 {
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "SjASMPlus",
+            "label": "Build project",
+            "type": "shell",
+            "command": "make build",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "linux": {
+                "command": "make build",
+            },
+            "osx": {
+                "command": "make build",
+            },
+            "windows": {
+                "command": "make build",
+                "options": {
+                    "shell": {
+                        "executable": "C:\\WINDOWS\\System32\\cmd.exe",
+                        "args": ["/d", "/c"]
+                    }
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "isBackground": false,
+            "presentation": {
+                "echo": false,
+                "reveal": "always",
+                "clear": true,
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true
+            },
+            "problemMatcher": "$errmatcher-sjasmplus"
+        },
+        {
+            "label": "SjASMPlus current file",
             "type": "shell",
             "command": "sjasmplus",
             "options": {
@@ -33,7 +70,7 @@ This is example build task for SjASMPlus macro-assembler which you can modify by
             },
             "group": {
                 "kind": "build",
-                "isDefault": true
+                "isDefault": false
             },
             "isBackground": false,
             "presentation": {
