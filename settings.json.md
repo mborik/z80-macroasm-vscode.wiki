@@ -12,12 +12,14 @@ This is my suggested project's settings which you can modify by your own prefere
         // disables color swatches or "pigments" on minimap because
         // hex-values starting with `#` are common number format in asm
         "editor.colorDecorators": false,
-        // disable intrusive formatting while typing a code
-        "editor.formatOnType": false,
+        // language specific formatting while typing a code
+        "editor.formatOnType": true, // or false if you find it intrusive :)
     },
 
     "z80-macroasm.files.include": "**/*.{a80,asm,inc}",
+    // enable seekSymbolsThroughWorkspace on non-modular projects without imports
     "z80-macroasm.seekSymbolsThroughWorkspace": false,
+    "z80-macroasm.format.enabled": true,
     "z80-macroasm.format.baseIndent": 2,
     "z80-macroasm.format.controlIndent": 1,
     "z80-macroasm.format.whitespaceAfterInstruction": "auto",
