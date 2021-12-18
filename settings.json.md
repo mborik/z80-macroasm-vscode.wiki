@@ -24,6 +24,7 @@ This is my suggested project's settings which you can modify by your own prefere
     "z80-macroasm.format.controlIndent": 1,
     "z80-macroasm.format.whitespaceAfterInstruction": "auto",
     "z80-macroasm.format.spaceAfterArgument": false,
+    "z80-macroasm.format.spaceAfterInstruction": true,
     "z80-macroasm.format.uppercaseKeywords": false,
     "z80-macroasm.format.bracketType": "no-change",
     "z80-macroasm.format.colonAfterLabels": "no-change",
