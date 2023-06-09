@@ -31,8 +31,8 @@ This is my suggested project's settings which you can modify by your own prefere
     "z80-macroasm.format.colonAfterLabels": "no-change",
     "z80-macroasm.format.hexaNumberStyle": "no-change",
     "z80-macroasm.format.hexaNumberCase": "no-change",
-    "z80-macroasm.format.suggestOnInstructions": false,
     "z80-macroasm.format.splitInstructionsByColon": true,
+    "z80-macroasm.suggestOnInstructions": false,
 
     // overrides associations for another assembly language
     // parsers and extensions to prevent from mismatches
